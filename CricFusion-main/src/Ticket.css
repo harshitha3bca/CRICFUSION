@@ -1,0 +1,1149 @@
+/* =====================================================
+   CRICFUSION TICKET
+   HORIZONTAL - NO OVERLAP
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.ticket-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 30px 0 70px;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.ticket-header {
+  width: 92%;
+  max-width: 1250px;
+  margin: 0 auto 25px;
+  min-height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.ticket-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-brand img {
+  width: 145px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.ticket-nav-button,
+.ticket-bookings-button {
+  border: 1px solid #333;
+  background: #111;
+  color: #fff;
+
+  padding: 11px 18px;
+  border-radius: 9px;
+
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.ticket-nav-button:hover,
+.ticket-bookings-button:hover {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+/* =====================================================
+   SUCCESS
+   ===================================================== */
+
+.ticket-success {
+  width: 92%;
+  max-width: 1250px;
+  margin: 0 auto 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+}
+
+.ticket-success-icon {
+  width: 46px;
+  height: 46px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #7c3aed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.ticket-success-title {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.ticket-success h1 {
+  margin: 2px 0;
+  font-size: 23px;
+  line-height: 1.2;
+}
+
+.ticket-success p {
+  margin: 0;
+  color: #999;
+  font-size: 13px;
+}
+
+/* =====================================================
+   CONTAINER
+   ===================================================== */
+
+.ticket-container {
+  width: 92%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* =====================================================
+   MAIN HORIZONTAL TICKET
+   ===================================================== */
+
+.real-ticket {
+  width: 100%;
+  min-height: 410px;
+
+  display: grid;
+
+  /*
+    LEFT STRIP
+    MAIN BODY
+    QR STUB
+  */
+
+  grid-template-columns:
+    105px
+    minmax(0, 1fr)
+    285px;
+
+  background: #f7f7f9;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  color: #111;
+
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.75),
+    0 0 0 1px rgba(124, 58, 237, 0.4);
+}
+
+/* =====================================================
+   LEFT BRAND STRIP
+   ===================================================== */
+
+.ticket-brand-strip {
+  width: 105px;
+  min-width: 105px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #7c3aed 0%,
+      #5b21b6 55%,
+      #3b0764 100%
+    );
+
+  color: #fff;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px 8px;
+
+  text-align: center;
+
+  position: relative;
+}
+
+.ticket-strip-logo {
+  width: 90px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-strip-logo img {
+  width: 88px;
+  height: 42px;
+
+  object-fit: contain;
+  display: block;
+}
+
+.ticket-strip-line {
+  width: 42px;
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.6);
+
+  margin: 18px 0;
+}
+
+.ticket-strip-title {
+  font-size: 10px;
+  line-height: 1.55;
+
+  letter-spacing: 1.8px;
+  font-weight: 900;
+}
+
+.ticket-strip-text {
+  position: absolute;
+  bottom: 20px;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+  font-weight: 900;
+
+  opacity: 0.7;
+}
+
+/* =====================================================
+   MAIN BODY
+   ===================================================== */
+
+.ticket-body {
+  min-width: 0;
+
+  padding: 30px 32px 22px;
+
+  background: #fafafa;
+
+  border-right: 2px dashed #aaa;
+
+  overflow: hidden;
+}
+
+/* =====================================================
+   MATCH HEADER
+   ===================================================== */
+
+.ticket-match-header {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(180px, 1fr)
+    90px
+    minmax(180px, 1fr);
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+/* =====================================================
+   TEAM SIDE
+   ===================================================== */
+
+.team-side {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.team-side:last-child {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+/* =====================================================
+   LOGO
+   ===================================================== */
+
+.team-logo-wrapper {
+  width: 82px;
+  height: 82px;
+
+  min-width: 82px;
+  max-width: 82px;
+
+  border-radius: 50%;
+
+  background: #fff;
+
+  border: 2px solid #ddd;
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.13);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px;
+
+  overflow: hidden;
+}
+
+.team-logo {
+  width: 64px;
+  height: 64px;
+
+  max-width: 64px;
+  max-height: 64px;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+.team-logo-fallback {
+  width: 64px;
+  height: 64px;
+
+  border-radius: 50%;
+
+  background: #7c3aed;
+  color: #fff;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 19px;
+  font-weight: 900;
+}
+
+/* =====================================================
+   TEAM NAME
+   ===================================================== */
+
+.team-name {
+  min-width: 0;
+
+  color: #171717;
+
+  font-size: 16px;
+  font-weight: 850;
+
+  line-height: 1.25;
+
+  overflow-wrap: break-word;
+}
+
+/* =====================================================
+   VS
+   ===================================================== */
+
+.vs-block {
+  width: 90px;
+  min-width: 90px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.match-type {
+  color: #7c3aed;
+
+  font-size: 8px;
+  font-weight: 900;
+
+  letter-spacing: 1.5px;
+
+  margin-bottom: 5px;
+
+  white-space: nowrap;
+}
+
+.vs-text {
+  color: #222;
+
+  font-size: 21px;
+  font-weight: 950;
+
+  line-height: 1;
+}
+
+.match-live {
+  margin-top: 7px;
+
+  color: #777;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+
+  white-space: nowrap;
+}
+
+/* =====================================================
+   MATCH NAME
+   ===================================================== */
+
+.ticket-match-name {
+  width: 100%;
+
+  margin-top: 20px;
+  padding: 15px 5px 13px;
+
+  border-top: 1px solid #ddd;
+
+  text-align: center;
+
+  color: #222;
+
+  font-size: 15px;
+  font-weight: 850;
+
+  line-height: 1.3;
+
+  white-space: normal;
+}
+
+/* =====================================================
+   DATE ROW
+   ===================================================== */
+
+.ticket-date-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr
+    1px
+    1fr
+    1px
+    1.5fr;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 15px 0;
+
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.ticket-date-item {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.ticket-date-item strong {
+  color: #18181b;
+
+  font-size: 12px;
+
+  line-height: 1.3;
+
+  white-space: normal;
+}
+
+.ticket-stadium-item strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticket-date-divider {
+  width: 1px;
+  height: 32px;
+
+  background: #d0d0d4;
+}
+
+/* =====================================================
+   LABEL
+   ===================================================== */
+
+.ticket-label {
+  color: #777;
+
+  font-size: 8px;
+
+  letter-spacing: 1.4px;
+
+  font-weight: 900;
+}
+
+/* =====================================================
+   BOTTOM INFORMATION
+   ===================================================== */
+
+.ticket-bottom-info {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    1px
+    minmax(0, 1fr)
+    1px
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-top: 17px;
+}
+
+.ticket-bottom-item {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.bottom-icon {
+  width: 31px;
+  height: 31px;
+
+  min-width: 31px;
+
+  border-radius: 8px;
+
+  background: #eee7ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+}
+
+.ticket-bottom-item > div {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.ticket-bottom-item strong {
+  display: block;
+
+  max-width: 100%;
+
+  color: #18181b;
+
+  font-size: 11px;
+
+  line-height: 1.3;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket-bottom-item small {
+  color: #777;
+
+  font-size: 8px;
+
+  text-transform: capitalize;
+}
+
+.ticket-info-divider {
+  width: 1px;
+  height: 35px;
+
+  background: #d0d0d4;
+}
+
+.total-item strong {
+  color: #7c3aed;
+
+  font-size: 15px;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.ticket-body-footer {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-top: 17px;
+  padding-top: 12px;
+
+  border-top: 1px solid #ddd;
+}
+
+.ticket-body-footer > div:first-child {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.ticket-body-footer strong {
+  color: #222;
+
+  font-size: 10px;
+
+  letter-spacing: 0.8px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket-valid {
+  color: #16a34a;
+
+  font-size: 8px;
+
+  font-weight: 900;
+
+  letter-spacing: 0.8px;
+
+  white-space: nowrap;
+}
+
+/* =====================================================
+   QR STUB
+   ===================================================== */
+
+.ticket-qr-stub {
+  width: 285px;
+  min-width: 285px;
+
+  min-height: 100%;
+
+  background: #ededf1;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px 24px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+/* =====================================================
+   NOTCHES
+   ===================================================== */
+
+.stub-notch {
+  position: absolute;
+
+  width: 26px;
+  height: 26px;
+
+  border-radius: 50%;
+
+  background: #000;
+
+  left: -13px;
+}
+
+.stub-notch-top {
+  top: -13px;
+}
+
+.stub-notch-bottom {
+  bottom: -13px;
+}
+
+/* =====================================================
+   QR TITLE
+   ===================================================== */
+
+.qr-title {
+  color: #555;
+
+  font-size: 9px;
+
+  letter-spacing: 1.5px;
+
+  font-weight: 900;
+
+  margin-bottom: 11px;
+}
+
+/* =====================================================
+   QR BOX
+   ===================================================== */
+
+.ticket-qr {
+  width: 140px;
+  height: 140px;
+
+  padding: 9px;
+
+  background: #fff;
+
+  border: 1px solid #d0d0d4;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.ticket-qr img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+.qr-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #fff;
+
+  color: #111;
+}
+
+.qr-pattern {
+  font-size: 68px;
+  line-height: 0.8;
+}
+
+.qr-placeholder span {
+  margin-top: 7px;
+
+  font-size: 10px;
+
+  font-weight: 900;
+
+  letter-spacing: 2px;
+}
+
+/* =====================================================
+   SCAN
+   ===================================================== */
+
+.scan-text {
+  margin-top: 9px;
+
+  color: #555;
+
+  font-size: 8px;
+
+  font-weight: 900;
+
+  letter-spacing: 1.2px;
+}
+
+.stub-booking {
+  max-width: 220px;
+
+  margin-top: 6px;
+
+  color: #333;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* =====================================================
+   BARCODE
+   ===================================================== */
+
+.barcode-section {
+  width: 100%;
+
+  margin-top: 12px;
+}
+
+.barcode {
+  width: 100%;
+  height: 34px;
+
+  background: #fff;
+
+  padding: 4px 7px;
+
+  display: flex;
+
+  align-items: stretch;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.barcode span {
+  height: 100%;
+
+  background: #111;
+
+  display: block;
+
+  flex-shrink: 0;
+}
+
+.barcode-number {
+  margin-top: 4px;
+
+  color: #555;
+
+  font-size: 7px;
+
+  text-align: center;
+
+  letter-spacing: 1px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stub-footer {
+  margin-top: 10px;
+
+  color: #777;
+
+  font-size: 7px;
+
+  line-height: 1.5;
+
+  font-weight: 900;
+
+  letter-spacing: 1.3px;
+
+  text-align: center;
+}
+
+/* =====================================================
+   ACTIONS
+   ===================================================== */
+
+.ticket-actions {
+  margin-top: 25px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.ticket-actions button {
+  min-height: 44px;
+
+  padding: 0 18px;
+
+  border: 1px solid #333;
+
+  border-radius: 9px;
+
+  background: #111;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ticket-actions button:hover {
+  background: #7c3aed;
+
+  border-color: #7c3aed;
+}
+
+/* =====================================================
+   LOADING
+   ===================================================== */
+
+.ticket-loading {
+  min-height: 400px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #aaa;
+
+  font-size: 15px;
+}
+
+/* =====================================================
+   IMPORTANT:
+   MEDIUM SCREEN
+   ===================================================== */
+
+@media (max-width: 1100px) {
+  .real-ticket {
+    grid-template-columns:
+      90px
+      minmax(0, 1fr)
+      250px;
+  }
+
+  .ticket-brand-strip {
+    width: 90px;
+    min-width: 90px;
+  }
+
+  .ticket-qr-stub {
+    width: 250px;
+    min-width: 250px;
+
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .ticket-body {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .ticket-match-header {
+    grid-template-columns:
+      minmax(140px, 1fr)
+      70px
+      minmax(140px, 1fr);
+  }
+
+  .team-logo-wrapper {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+  }
+
+  .team-logo {
+    width: 54px;
+    height: 54px;
+  }
+
+  .team-name {
+    font-size: 14px;
+  }
+}
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 850px) {
+  /*
+     Keep ticket horizontal.
+     Do NOT squeeze it.
+  */
+
+  .ticket-container {
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .real-ticket {
+    width: 1000px;
+    min-width: 1000px;
+
+    grid-template-columns:
+      100px
+      1fr
+      280px;
+  }
+
+  .ticket-body {
+    padding: 30px 32px 22px;
+  }
+
+  .ticket-brand-strip {
+    width: 100px;
+    min-width: 100px;
+  }
+
+  .ticket-qr-stub {
+    width: 280px;
+    min-width: 280px;
+  }
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 600px) {
+  .ticket-page {
+    padding-top: 18px;
+  }
+
+  .ticket-header {
+    width: calc(100% - 24px);
+  }
+
+  .ticket-brand img {
+    width: 115px;
+  }
+
+  .ticket-nav-button,
+  .ticket-bookings-button {
+    padding: 9px 10px;
+    font-size: 10px;
+  }
+
+  .ticket-success {
+    width: calc(100% - 24px);
+    justify-content: flex-start;
+  }
+
+  .ticket-success h1 {
+    font-size: 18px;
+  }
+
+  .ticket-container {
+    width: calc(100% - 12px);
+  }
+
+  /*
+     Fixed landscape ticket.
+     User can scroll horizontally.
+  */
+
+  .real-ticket {
+    width: 1000px;
+    min-width: 1000px;
+
+    grid-template-columns:
+      100px
+      620px
+      280px;
+  }
+}
+
+/* =====================================================
+   PRINT
+   ===================================================== */
+
+@media print {
+  body {
+    background: #fff !important;
+  }
+
+  .ticket-page {
+    background: #fff !important;
+
+    padding: 0;
+
+    min-height: auto;
+  }
+
+  .ticket-header,
+  .ticket-success,
+  .ticket-actions {
+    display: none !important;
+  }
+
+  .ticket-container {
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+
+    overflow: visible;
+  }
+
+  .real-ticket {
+    width: 100%;
+
+    min-width: 0;
+
+    box-shadow: none;
+
+    border: 1px solid #ddd;
+  }
+
+  .ticket-brand-strip,
+  .ticket-qr-stub {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

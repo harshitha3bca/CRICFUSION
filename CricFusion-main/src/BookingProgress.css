@@ -1,0 +1,246 @@
+
+/* =====================================================
+   CRICFUSION BOOKING PROGRESS TRACKER
+   Compact horizontal layout.
+   Appears below the booking page content.
+===================================================== */
+
+.booking-progress {
+  position: relative;
+  top: auto;
+  z-index: 1;
+
+  width: calc(100% - 32px);
+  max-width: 1000px;
+  margin: 12px auto 20px;
+  padding: 8px 14px;
+
+  background: #111827;
+  color: #f9fafb;
+
+  border: 1px solid rgba(199, 204, 214, 0.2);
+  border-radius: 10px;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.booking-progress-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  margin-bottom: 7px;
+  padding-bottom: 6px;
+
+  border-bottom: 1px solid rgba(199, 204, 214, 0.14);
+}
+
+.booking-progress-heading > span {
+  color: #a5b4fc;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.booking-progress-heading > strong {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Horizontal steps */
+
+.booking-progress-list {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  gap: 0;
+}
+
+.booking-progress-step {
+  position: relative;
+
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  min-width: 0;
+  min-height: 0;
+  padding: 0 3px;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.booking-progress-step:last-child {
+  padding-right: 0;
+}
+
+/* Horizontal connector */
+
+.booking-progress-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+
+  left: calc(50% + 13px);
+  top: 10px;
+
+  width: calc(100% - 26px);
+  height: 2px;
+
+  background: #374151;
+}
+
+.booking-progress-step.is-completed:not(:last-child)::after {
+  background: #16a34a;
+}
+
+/* Number circles */
+
+.booking-progress-marker {
+  position: relative;
+  z-index: 1;
+
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1.5px solid #4b5563;
+  border-radius: 50%;
+
+  background: #1f2937;
+  color: #d1d5db;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+.booking-progress-step.is-active .booking-progress-marker {
+  border-color: #a78bfa;
+  background: #312e81;
+  color: #ffffff;
+
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.12);
+}
+
+.booking-progress-step.is-completed .booking-progress-marker {
+  border-color: #16a34a;
+  background: #16a34a;
+  color: #ffffff;
+}
+
+/* Step labels */
+
+.booking-progress-step-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.booking-progress-step-text > span {
+  color: #d1d5db;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.booking-progress-step.is-active
+  .booking-progress-step-text > span {
+  color: #ffffff;
+}
+
+.booking-progress-step.is-completed
+  .booking-progress-step-text > span {
+  color: #f9fafb;
+}
+
+.booking-progress-step-text > small {
+  color: #9ca3af;
+  font-size: 8px;
+  line-height: 1.2;
+}
+
+.booking-progress-step.is-active
+  .booking-progress-step-text > small {
+  color: #c4b5fd;
+}
+
+.booking-progress-step.is-completed
+  .booking-progress-step-text > small {
+  color: #4ade80;
+}
+
+.booking-progress-step.is-skipped
+  .booking-progress-step-text > small {
+  color: #9ca3af;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .booking-progress {
+    width: calc(100% - 12px);
+    padding: 7px 5px;
+    margin: 10px auto 16px;
+    border-radius: 8px;
+  }
+
+  .booking-progress-heading {
+    margin-bottom: 6px;
+    padding-bottom: 5px;
+  }
+
+  .booking-progress-heading > span {
+    font-size: 7px;
+    letter-spacing: 0.6px;
+  }
+
+  .booking-progress-heading > strong {
+    font-size: 11px;
+  }
+
+  .booking-progress-step {
+    gap: 4px;
+    padding: 0 1px;
+  }
+
+  .booking-progress-marker {
+    flex-basis: 20px;
+    width: 20px;
+    height: 20px;
+    font-size: 9px;
+  }
+
+  .booking-progress-step:not(:last-child)::after {
+    left: calc(50% + 12px);
+    top: 9px;
+    width: calc(100% - 24px);
+  }
+
+  .booking-progress-step-text > span {
+    font-size: 8px;
+  }
+
+  .booking-progress-step-text > small {
+    font-size: 7px;
+  }
+}
+

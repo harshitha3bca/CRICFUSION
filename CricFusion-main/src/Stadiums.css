@@ -1,0 +1,878 @@
+/* =====================================================
+   CRICFUSION - STADIUMS PAGE
+   BLACK + PURPLE + WHITE
+===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.stadiums-page {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(126, 34, 206, 0.18),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(168, 85, 247, 0.12),
+      transparent 30%
+    ),
+    #050505;
+
+  color: #ffffff;
+
+  padding-bottom: 50px;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.stadiums-navbar {
+  width: 100%;
+  min-height: 78px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 6%;
+
+  background: rgba(5, 5, 5, 0.96);
+
+  border-bottom:
+    1px solid rgba(168, 85, 247, 0.22);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 100;
+}
+
+.stadiums-logo-section {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+}
+
+.stadiums-logo-section img {
+  width: 48px;
+  height: 48px;
+
+  object-fit: contain;
+}
+
+.stadiums-logo-section span {
+  font-size: 22px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+
+  color: #ffffff;
+}
+
+.stadiums-nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.stadiums-nav-links button {
+  border: none;
+
+  background: transparent;
+
+  color: #cfcfcf;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.stadiums-nav-links button:hover {
+  color: #ffffff;
+
+  background:
+    rgba(168, 85, 247, 0.12);
+}
+
+.stadiums-nav-links .stadiums-active {
+  color: #ffffff;
+
+  background:
+    rgba(168, 85, 247, 0.18);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.stadiums-header {
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  padding: 75px 25px 50px;
+
+  text-align: center;
+}
+
+.stadiums-small-title {
+  margin: 0 0 12px;
+
+  color: #c084fc;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.stadiums-header h1 {
+  margin: 0;
+
+  font-size: clamp(38px, 5vw, 62px);
+
+  font-weight: 900;
+
+  letter-spacing: -1px;
+}
+
+.stadiums-header h1 span {
+  color: #a855f7;
+}
+
+.stadiums-description {
+  max-width: 700px;
+
+  margin: 20px auto 0;
+
+  color: #a7a7a7;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   HOME BUTTON
+===================================================== */
+
+.stadiums-home-button {
+  margin-top: 28px;
+
+  padding: 12px 22px;
+
+  border: 1px solid
+    rgba(168, 85, 247, 0.45);
+
+  border-radius: 10px;
+
+  background:
+    rgba(168, 85, 247, 0.10);
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.stadiums-home-button:hover {
+  background: #7e22ce;
+
+  border-color: #a855f7;
+
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.stadiums-container {
+  width: 90%;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+}
+
+
+/* =====================================================
+   GRID
+===================================================== */
+
+.stadiums-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 28px;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.stadium-card {
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(25, 25, 25, 0.98),
+      rgba(10, 10, 10, 0.98)
+    );
+
+  border:
+    1px solid rgba(168, 85, 247, 0.22);
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 45px rgba(0, 0, 0, 0.35);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.stadium-card:hover {
+  transform: translateY(-7px);
+
+  border-color:
+    rgba(168, 85, 247, 0.65);
+
+  box-shadow:
+    0 20px 55px
+    rgba(126, 34, 206, 0.18);
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.stadium-card-image-wrapper {
+  height: 220px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(168, 85, 247, 0.22),
+      rgba(0, 0, 0, 0.95)
+    );
+}
+
+.stadium-card-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.4s ease;
+}
+
+.stadium-card:hover
+.stadium-card-image {
+  transform: scale(1.06);
+}
+
+.stadium-image-fallback::after {
+  content: "CRICFUSION";
+
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color:
+    rgba(255, 255, 255, 0.4);
+
+  font-size: 25px;
+
+  font-weight: 900;
+
+  letter-spacing: 4px;
+}
+
+
+/* =====================================================
+   NUMBER
+===================================================== */
+
+.stadium-number {
+  position: absolute;
+
+  top: 15px;
+  left: 15px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    rgba(0, 0, 0, 0.75);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.18);
+
+  color: #ffffff;
+
+  font-size: 12px;
+
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   CARD CONTENT
+===================================================== */
+
+.stadium-card-content {
+  padding: 22px;
+}
+
+.stadium-city {
+  margin: 0 0 9px;
+
+  color: #c084fc;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.stadium-card-content h2 {
+  min-height: 58px;
+
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: 20px;
+
+  line-height: 1.35;
+}
+
+
+/* =====================================================
+   DETAILS BUTTON
+===================================================== */
+
+.stadium-details-button {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 13px 16px;
+
+  border:
+    1px solid
+    rgba(168, 85, 247, 0.45);
+
+  border-radius: 10px;
+
+  background:
+    rgba(168, 85, 247, 0.10);
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.stadium-details-button span {
+  color: #c084fc;
+
+  font-size: 18px;
+}
+
+.stadium-details-button:hover {
+  background: #7e22ce;
+
+  border-color: #a855f7;
+
+  transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   STADIUM INFORMATION BACK BUTTON
+===================================================== */
+
+.stadium-information-back {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: 30px auto 0;
+}
+
+.stadium-information-back button {
+  border: none;
+
+  background: transparent;
+
+  color: #c084fc;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  padding: 10px 0;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.stadium-information-back button:hover {
+  color: #ffffff;
+
+  transform: translateX(-4px);
+}
+
+
+/* =====================================================
+   STADIUM INFORMATION PAGE
+===================================================== */
+
+.stadium-information-page {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding-bottom: 30px;
+}
+
+.stadium-information-header {
+  text-align: center;
+
+  padding:
+    35px 20px 35px;
+}
+
+.stadium-information-header h1 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size:
+    clamp(32px, 5vw, 55px);
+
+  font-weight: 900;
+
+  line-height: 1.15;
+}
+
+.stadium-information-city {
+  margin: 15px 0 0;
+
+  color: #c084fc;
+
+  font-size: 16px;
+
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   LARGE STADIUM IMAGE
+===================================================== */
+
+.stadium-information-image-wrapper {
+  width: 100%;
+
+  height: 470px;
+
+  overflow: hidden;
+
+  position: relative;
+
+  border-radius: 22px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(168, 85, 247, 0.22),
+      rgba(0, 0, 0, 0.95)
+    );
+
+  border:
+    1px solid
+    rgba(168, 85, 247, 0.30);
+
+  box-shadow:
+    0 20px 60px
+    rgba(0, 0, 0, 0.45);
+}
+
+.stadium-information-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.stadium-information-image-fallback::after {
+  content: "CRICFUSION";
+
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  font-size: 32px;
+
+  font-weight: 900;
+
+  letter-spacing: 5px;
+}
+
+
+/* =====================================================
+   INFORMATION GRID
+===================================================== */
+
+.stadium-information-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+
+  margin-top: 28px;
+}
+
+
+/* =====================================================
+   INFORMATION CARD
+===================================================== */
+
+.stadium-information-card {
+  display: flex;
+
+  gap: 18px;
+
+  padding: 28px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(25, 25, 25, 0.98),
+      rgba(10, 10, 10, 0.98)
+    );
+
+  border:
+    1px solid
+    rgba(168, 85, 247, 0.22);
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 40px
+    rgba(0, 0, 0, 0.30);
+}
+
+.stadium-information-icon {
+  min-width: 48px;
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background:
+    rgba(168, 85, 247, 0.13);
+
+  border:
+    1px solid
+    rgba(168, 85, 247, 0.25);
+
+  font-size: 21px;
+}
+
+.stadium-information-card h2 {
+  margin: 2px 0 10px;
+
+  color: #ffffff;
+
+  font-size: 19px;
+
+  font-weight: 800;
+}
+
+.stadium-information-card p {
+  margin: 0;
+
+  color: #a9a9a9;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   FACILITIES
+===================================================== */
+
+.stadium-facilities-card {
+  grid-column: 1 / -1;
+}
+
+.stadium-facilities-content {
+  width: 100%;
+}
+
+.stadium-facilities-list {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px 25px;
+
+  margin-top: 15px;
+}
+
+.stadium-facility-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px 12px;
+
+  color: #d5d5d5;
+
+  background:
+    rgba(168, 85, 247, 0.06);
+
+  border:
+    1px solid
+    rgba(168, 85, 247, 0.12);
+
+  border-radius: 8px;
+
+  font-size: 14px;
+}
+
+.stadium-facility-item span {
+  color: #c084fc;
+
+  font-size: 15px;
+
+  font-weight: 900;
+}
+
+
+/* =====================================================
+   BOTTOM TEXT
+===================================================== */
+
+.stadiums-bottom-text {
+  margin-top: 60px;
+
+  text-align: center;
+
+  color: #777777;
+
+  font-size: 14px;
+}
+
+.stadiums-bottom-text span {
+  color: #a855f7;
+
+  font-weight: 700;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+
+  .stadiums-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .stadium-information-image-wrapper {
+    height: 400px;
+  }
+}
+
+
+@media (max-width: 800px) {
+
+  .stadium-information-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stadium-facilities-card {
+    grid-column: auto;
+  }
+
+  .stadium-facilities-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .stadiums-navbar {
+    padding: 12px 20px;
+  }
+
+  .stadiums-logo-section span {
+    font-size: 18px;
+  }
+
+  .stadiums-nav-links button {
+    padding: 8px 10px;
+
+    font-size: 13px;
+  }
+
+  .stadiums-header {
+    padding:
+      55px 20px 35px;
+  }
+
+  .stadiums-header h1 {
+    font-size: 40px;
+  }
+
+  .stadiums-container {
+    width: 92%;
+  }
+
+  .stadiums-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stadium-card-image-wrapper {
+    height: 210px;
+  }
+
+  .stadium-information-page {
+    width: 92%;
+  }
+
+  .stadium-information-back {
+    width: 92%;
+  }
+
+  .stadium-information-image-wrapper {
+    height: 280px;
+
+    border-radius: 16px;
+  }
+
+  .stadium-information-header {
+    padding:
+      25px 10px 30px;
+  }
+
+  .stadium-information-header h1 {
+    font-size: 32px;
+  }
+
+  .stadium-information-card {
+    padding: 20px;
+
+    gap: 13px;
+  }
+
+  .stadium-information-icon {
+    min-width: 42px;
+
+    width: 42px;
+    height: 42px;
+
+    font-size: 18px;
+  }
+}

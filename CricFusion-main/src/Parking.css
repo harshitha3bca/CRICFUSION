@@ -1,0 +1,2310 @@
+/* =====================================================
+   CRICFUSION - PARKING PAGE
+   BLACK + PURPLE + WHITE
+   PROFESSIONAL PARKING RESERVATION UI
+===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.parking-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 5% 0%,
+      rgba(124, 58, 237, 0.16),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 95% 12%,
+      rgba(168, 85, 247, 0.1),
+      transparent 28%
+    ),
+    #08080d;
+  color: #ffffff;
+  padding-bottom: 70px;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.parking-header {
+  position: relative;
+  padding: 34px 6% 38px;
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(18, 18, 28, 0.98),
+      rgba(10, 10, 16, 0.98)
+    );
+}
+
+.parking-back-btn {
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.14);
+  background:
+    rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  padding:
+    11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 28px;
+  transition:
+    0.2s ease;
+}
+
+.parking-back-btn:hover {
+  background:
+    rgba(124, 58, 237, 0.18);
+  border-color:
+    rgba(168, 85, 247, 0.45);
+}
+
+.parking-header-content {
+  max-width:
+    900px;
+  margin:
+    auto;
+  text-align:
+    center;
+}
+
+.parking-eyebrow {
+  display:
+    inline-block;
+  color:
+    #c084fc;
+  font-size:
+    11px;
+  font-weight:
+    800;
+  letter-spacing:
+    3px;
+  margin-bottom:
+    8px;
+}
+
+.parking-header h1 {
+  margin:
+    0;
+  font-size:
+    clamp(
+      30px,
+      4vw,
+      48px
+    );
+  font-weight:
+    800;
+}
+
+.parking-header p {
+  margin:
+    12px 0 4px;
+  color:
+    #d4d4d8;
+  font-size:
+    17px;
+}
+
+.parking-header small {
+  color:
+    #8f8f9a;
+  font-size:
+    14px;
+}
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.parking-container {
+  width:
+    min(
+      1200px,
+      92%
+    );
+  margin:
+    35px auto;
+  display:
+    flex;
+  flex-direction:
+    column;
+  gap:
+    26px;
+}
+
+/* =====================================================
+   COMMON CARD
+===================================================== */
+
+.vehicle-section,
+.parking-slots-section,
+.parking-summary,
+.parking-location-card {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(20, 20, 30, 0.98),
+      rgba(13, 13, 20, 0.98)
+    );
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+  border-radius:
+    22px;
+  box-shadow:
+    0 18px 50px
+    rgba(0, 0, 0, 0.28);
+}
+
+/* =====================================================
+   LOCATION CARD
+===================================================== */
+
+.parking-location-card {
+  display:
+    flex;
+  align-items:
+    flex-start;
+  gap:
+    20px;
+  padding:
+    25px 28px;
+}
+
+.parking-location-icon {
+  width:
+    56px;
+  height:
+    56px;
+  flex-shrink:
+    0;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-radius:
+    16px;
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.14
+    );
+  font-size:
+    27px;
+}
+
+.parking-location-content {
+  flex:
+    1;
+}
+
+.parking-location-content > span {
+  color:
+    #a78bfa;
+  font-size:
+    10px;
+  font-weight:
+    800;
+  letter-spacing:
+    2px;
+}
+
+.parking-location-content h2 {
+  margin:
+    6px 0 5px;
+  font-size:
+    22px;
+}
+
+.parking-location-content p {
+  margin:
+    0;
+  color:
+    #9999a5;
+  font-size:
+    13px;
+  line-height:
+    1.6;
+}
+
+/* =====================================================
+   ROUTE
+===================================================== */
+
+.parking-route {
+  display:
+    flex;
+  align-items:
+    center;
+  margin-top:
+    20px;
+  gap:
+    10px;
+  flex-wrap:
+    wrap;
+}
+
+.route-step {
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    8px;
+  padding:
+    8px 11px;
+  border-radius:
+    9px;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.035
+    );
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+  color:
+    #d4d4d8;
+  font-size:
+    11px;
+  font-weight:
+    700;
+}
+
+.route-number {
+  color:
+    #c084fc;
+  font-size:
+    10px;
+  font-weight:
+    800;
+}
+
+.route-line {
+  width:
+    24px;
+  height:
+    1px;
+  background:
+    rgba(
+      167,
+      139,
+      250,
+      0.38
+    );
+}
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.section-title {
+  padding:
+    30px 30px 0;
+}
+
+.section-title span,
+.parking-section-header span,
+.summary-left > span {
+  color:
+    #a78bfa;
+  font-size:
+    11px;
+  font-weight:
+    800;
+  letter-spacing:
+    2px;
+}
+
+.section-title h2,
+.parking-section-header h2,
+.summary-left h2 {
+  margin:
+    7px 0 5px;
+  font-size:
+    24px;
+}
+
+.section-title p,
+.parking-section-header p,
+.summary-left p {
+  margin:
+    0;
+  color:
+    #9999a5;
+  font-size:
+    14px;
+}
+
+/* =====================================================
+   VEHICLE OPTIONS
+===================================================== */
+
+.vehicle-section {
+  padding-bottom:
+    30px;
+}
+
+.vehicle-options {
+  display:
+    grid;
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(
+        0,
+        1fr
+      )
+    );
+  gap:
+    18px;
+  margin:
+    24px 30px 0;
+}
+
+.vehicle-card {
+  position:
+    relative;
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    18px;
+  width:
+    100%;
+  padding:
+    20px;
+  border-radius:
+    16px;
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.08
+    );
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+  color:
+    #ffffff;
+  text-align:
+    left;
+  cursor:
+    pointer;
+  transition:
+    transform
+      0.2s ease,
+    border-color
+      0.2s ease,
+    background
+      0.2s ease;
+}
+
+.vehicle-card:hover {
+  transform:
+    translateY(-2px);
+  border-color:
+    rgba(
+      168,
+      85,
+      247,
+      0.45
+    );
+}
+
+.vehicle-active {
+  border-color:
+    #8b5cf6 !important;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(
+        124,
+        58,
+        237,
+        0.2
+      ),
+      rgba(
+        168,
+        85,
+        247,
+        0.06
+      )
+    );
+}
+
+.vehicle-icon {
+  width:
+    52px;
+  height:
+    52px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-radius:
+    14px;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+  font-size:
+    27px;
+}
+
+.vehicle-card strong {
+  display:
+    block;
+  font-size:
+    17px;
+  margin-bottom:
+    5px;
+}
+
+.vehicle-card span {
+  color:
+    #9696a2;
+  font-size:
+    13px;
+}
+
+.vehicle-check {
+  margin-left:
+    auto;
+  width:
+    25px;
+  height:
+    25px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-radius:
+    50%;
+  background:
+    #8b5cf6;
+  color:
+    #ffffff;
+  font-weight:
+    800;
+}
+
+/* =====================================================
+   PARKING SECTION HEADER
+===================================================== */
+
+.parking-slots-section {
+  padding:
+    30px;
+  overflow:
+    hidden;
+}
+
+.parking-section-header {
+  display:
+    flex;
+  align-items:
+    flex-end;
+  justify-content:
+    space-between;
+  gap:
+    30px;
+}
+
+.parking-live-info {
+  min-width:
+    220px;
+  padding:
+    14px 16px;
+  border-radius:
+    14px;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+}
+
+.parking-live-count {
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    8px;
+  color:
+    #9d9da8;
+  font-size:
+    9px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.4px;
+}
+
+.live-dot {
+  width:
+    7px;
+  height:
+    7px;
+  border-radius:
+    50%;
+  background:
+    #8b5cf6;
+  box-shadow:
+    0 0 10px
+    rgba(
+      139,
+      92,
+      246,
+      0.7
+    );
+}
+
+.parking-counts {
+  display:
+    flex;
+  gap:
+    18px;
+  margin-top:
+    8px;
+}
+
+.parking-counts span {
+  display:
+    flex;
+  gap:
+    5px;
+  color:
+    #8f8f9a;
+  font-size:
+    11px;
+}
+
+.parking-counts strong {
+  color:
+    #ffffff;
+}
+
+.parking-counts .booked-number {
+  color:
+    #f87171;
+}
+
+/* =====================================================
+   LEGEND
+===================================================== */
+
+.parking-map-legend {
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    flex-end;
+  gap:
+    18px;
+  margin-top:
+    18px;
+  color:
+    #9d9da8;
+  font-size:
+    11px;
+}
+
+.parking-map-legend div {
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    7px;
+}
+
+.legend-box {
+  width:
+    11px;
+  height:
+    11px;
+  border-radius:
+    3px;
+  display:
+    inline-block;
+}
+
+.legend-open {
+  background:
+    #2a2a34;
+  border:
+    1px solid
+    #71717a;
+}
+
+.legend-selected {
+  background:
+    #7c3aed;
+  border:
+    1px solid
+    #a78bfa;
+}
+
+.legend-booked {
+  background:
+    #4b1f28;
+  border:
+    1px solid
+    #ef4444;
+}
+
+/* =====================================================
+   PROFESSIONAL PARKING MAP
+===================================================== */
+
+.professional-parking-map {
+  position:
+    relative;
+  margin-top:
+    24px;
+  border-radius:
+    20px;
+  background:
+    #0a0a0f;
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.08
+    );
+  overflow:
+    hidden;
+}
+
+/* =====================================================
+   MAP TOP
+===================================================== */
+
+.map-top-zone {
+  display:
+    grid;
+  grid-template-columns:
+    120px
+    1fr
+    120px;
+  align-items:
+    center;
+  gap:
+    20px;
+  padding:
+    18px 22px;
+  border-bottom:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+  background:
+    linear-gradient(
+      180deg,
+      rgba(
+        255,
+        255,
+        255,
+        0.025
+      ),
+      transparent
+    );
+}
+
+.entry-gate,
+.exit-gate {
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  gap:
+    8px;
+  padding:
+    10px 12px;
+  border-radius:
+    9px;
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.09
+    );
+  border:
+    1px solid
+    rgba(
+      139,
+      92,
+      246,
+      0.25
+    );
+  color:
+    #c4b5fd;
+  font-size:
+    10px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.2px;
+}
+
+.entry-gate strong,
+.exit-gate strong {
+  color:
+    #8b5cf6;
+  font-size:
+    17px;
+}
+
+.parking-sign {
+  justify-self:
+    center;
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    12px;
+  padding:
+    8px 15px;
+  border-radius:
+    12px;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+}
+
+.parking-sign-icon {
+  width:
+    34px;
+  height:
+    34px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-radius:
+    8px;
+  background:
+    #7c3aed;
+  color:
+    #ffffff;
+  font-size:
+    19px;
+  font-weight:
+    900;
+}
+
+.parking-sign strong,
+.parking-sign span {
+  display:
+    block;
+}
+
+.parking-sign strong {
+  font-size:
+    11px;
+  letter-spacing:
+    1px;
+}
+
+.parking-sign span {
+  margin-top:
+    3px;
+  color:
+    #777783;
+  font-size:
+    8px;
+  letter-spacing:
+    1.2px;
+}
+
+/* =====================================================
+   TRAFFIC FLOW
+===================================================== */
+
+.parking-road-label {
+  padding:
+    9px;
+  text-align:
+    center;
+  color:
+    #666672;
+  font-size:
+    9px;
+  font-weight:
+    800;
+  letter-spacing:
+    2px;
+  border-bottom:
+    1px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+}
+
+/* =====================================================
+   PARKING FLOOR
+===================================================== */
+
+.parking-floor {
+  padding:
+    22px;
+  background:
+    linear-gradient(
+      180deg,
+      #0c0c12,
+      #0a0a0f
+    );
+
+  /* ADDED ONLY FOR SLOT SCROLLING */
+  max-height:
+    850px;
+  overflow-y:
+    auto;
+  overflow-x:
+    hidden;
+}
+
+/* =====================================================
+   PARKING FLOOR SCROLLBAR
+===================================================== */
+
+.parking-floor::-webkit-scrollbar {
+  width:
+    8px;
+}
+
+.parking-floor::-webkit-scrollbar-track {
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.03
+    );
+  border-radius:
+    10px;
+}
+
+.parking-floor::-webkit-scrollbar-thumb {
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.55
+    );
+  border-radius:
+    10px;
+}
+
+.parking-floor::-webkit-scrollbar-thumb:hover {
+  background:
+    rgba(
+      139,
+      92,
+      246,
+      0.8
+    );
+}
+
+/* =====================================================
+   ZONE LABELS
+===================================================== */
+
+.parking-boundary {
+  position:
+    relative;
+  border:
+    2px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.065
+    );
+  border-radius:
+    16px;
+  padding:
+    46px 18px 55px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(
+        255,
+        255,
+        255,
+        0.012
+      )
+        0 1px,
+      transparent
+        1px 44px
+    );
+}
+
+.zone-label {
+  position:
+    absolute;
+  top:
+    13px;
+  padding:
+    6px 10px;
+  border-radius:
+    6px;
+  color:
+    #8e8e9a;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+  font-size:
+    8px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.5px;
+}
+
+.zone-left {
+  left:
+    16px;
+}
+
+.zone-right {
+  right:
+    16px;
+}
+
+/* =====================================================
+   ROWS
+===================================================== */
+
+.parking-rows {
+  display:
+    flex;
+  flex-direction:
+    column;
+  gap:
+    18px;
+}
+
+.parking-map-row {
+  display:
+    grid;
+  grid-template-columns:
+    minmax(
+      0,
+      1fr
+    )
+    76px
+    minmax(
+      0,
+      1fr
+    );
+  gap:
+    12px;
+  align-items:
+    stretch;
+}
+
+/* =====================================================
+   PARKING SIDES
+===================================================== */
+
+.parking-side {
+  display:
+    grid;
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(
+        0,
+        1fr
+      )
+    );
+  gap:
+    10px;
+}
+
+.parking-side-left {
+  padding-right:
+    5px;
+}
+
+.parking-side-right {
+  padding-left:
+    5px;
+}
+
+/* =====================================================
+   CENTRAL LANE
+===================================================== */
+
+.parking-central-lane {
+  position:
+    relative;
+  min-height:
+    160px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-left:
+    1px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.09
+    );
+  border-right:
+    1px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.09
+    );
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(
+        255,
+        255,
+        255,
+        0.022
+      )
+        0 24px,
+      rgba(
+        255,
+        255,
+        255,
+        0.01
+      )
+        24px 48px
+    );
+}
+
+.parking-central-lane > span {
+  width:
+    26px;
+  height:
+    26px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  border-radius:
+    50%;
+  background:
+    #181820;
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.09
+    );
+  color:
+    #73737f;
+  font-size:
+    9px;
+  font-weight:
+    800;
+}
+
+.lane-center-line {
+  position:
+    absolute;
+  top:
+    10px;
+  bottom:
+    10px;
+  left:
+    50%;
+  border-left:
+    2px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.11
+    );
+}
+
+/* =====================================================
+   PROFESSIONAL PARKING SLOT
+===================================================== */
+
+.professional-parking-slot {
+  position:
+    relative;
+  width:
+    100%;
+  min-height:
+    150px;
+  padding:
+    10px;
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.11
+    );
+  border-radius:
+    10px;
+  background:
+    linear-gradient(
+      160deg,
+      #17171f,
+      #101017
+    );
+  color:
+    #ffffff;
+  cursor:
+    pointer;
+  transition:
+    transform
+      0.2s ease,
+    border-color
+      0.2s ease,
+    box-shadow
+      0.2s ease,
+    background
+      0.2s ease;
+}
+
+.professional-parking-slot::before {
+  content:
+    "";
+  position:
+    absolute;
+  inset:
+    7px;
+  border:
+    1px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+  border-radius:
+    7px;
+  pointer-events:
+    none;
+}
+
+.professional-parking-slot:hover:not(:disabled) {
+  transform:
+    translateY(-3px);
+  border-color:
+    rgba(
+      167,
+      139,
+      250,
+      0.75
+    );
+  box-shadow:
+    0 12px 25px
+    rgba(
+      0,
+      0,
+      0,
+      0.3
+    );
+}
+
+/* =====================================================
+   SLOT HEADER
+===================================================== */
+
+.professional-slot-line {
+  position:
+    relative;
+  z-index:
+    2;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    space-between;
+  gap:
+    7px;
+}
+
+.professional-slot-number {
+  color:
+    #ffffff;
+  font-size:
+    13px;
+  font-weight:
+    900;
+  letter-spacing:
+    0.5px;
+}
+
+.professional-slot-status {
+  padding:
+    4px 6px;
+  border-radius:
+    5px;
+  font-size:
+    7px;
+  font-weight:
+    900;
+  letter-spacing:
+    0.7px;
+}
+
+.status-available {
+  color:
+    #aaaab4;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.045
+    );
+}
+
+.status-selected {
+  color:
+    #ddd0ff;
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.24
+    );
+}
+
+.status-booked {
+  color:
+    #fca5a5;
+  background:
+    rgba(
+      239,
+      68,
+      68,
+      0.14
+    );
+}
+
+/* =====================================================
+   CAR GRAPHIC
+===================================================== */
+
+.professional-slot-center {
+  position:
+    relative;
+  z-index:
+    2;
+  height:
+    82px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  gap:
+    7px;
+}
+
+.parking-car {
+  position:
+    relative;
+  width:
+    38px;
+  height:
+    69px;
+  border-radius:
+    10px 10px 8px 8px;
+  background:
+    linear-gradient(
+      180deg,
+      #393944,
+      #1c1c25
+    );
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.15
+    );
+  box-shadow:
+    inset
+      0 0 0
+      2px
+      rgba(
+        0,
+        0,
+        0,
+        0.25
+      ),
+    0 7px 13px
+      rgba(
+        0,
+        0,
+        0,
+        0.28
+      );
+}
+
+.car-window {
+  position:
+    absolute;
+  left:
+    7px;
+  right:
+    7px;
+  top:
+    10px;
+  height:
+    19px;
+  border-radius:
+    5px;
+  background:
+    linear-gradient(
+      180deg,
+      #7a7a87,
+      #40404a
+    );
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.14
+    );
+}
+
+.car-light {
+  position:
+    absolute;
+  bottom:
+    9px;
+  width:
+    6px;
+  height:
+    4px;
+  border-radius:
+    2px;
+  background:
+    #ef4444;
+}
+
+.light-one {
+  left:
+    7px;
+}
+
+.light-two {
+  right:
+    7px;
+}
+
+.parking-wheel-mark {
+  width:
+    5px;
+  height:
+    22px;
+  border-radius:
+    4px;
+  background:
+    #07070a;
+  opacity:
+    0.9;
+}
+
+/* =====================================================
+   SLOT FOOTER
+===================================================== */
+
+.professional-slot-footer {
+  position:
+    relative;
+  z-index:
+    2;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    space-between;
+  border-top:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+  padding-top:
+    7px;
+}
+
+.professional-slot-footer span {
+  color:
+    #777783;
+  font-size:
+    7px;
+  font-weight:
+    800;
+  letter-spacing:
+    1px;
+}
+
+.professional-slot-footer strong {
+  color:
+    #c4b5fd;
+  font-size:
+    10px;
+}
+
+/* =====================================================
+   SELECTED
+===================================================== */
+
+.professional-slot-selected {
+  border-color:
+    #8b5cf6 !important;
+  background:
+    linear-gradient(
+      160deg,
+      rgba(
+        124,
+        58,
+        237,
+        0.3
+      ),
+      rgba(
+        69,
+        28,
+        110,
+        0.14
+      )
+    ) !important;
+  box-shadow:
+    0 0 0 2px
+      rgba(
+        139,
+        92,
+        246,
+        0.14
+      ),
+    0 16px 30px
+      rgba(
+        124,
+        58,
+        237,
+        0.17
+      );
+}
+
+.professional-slot-selected
+.parking-car {
+  border-color:
+    #a78bfa;
+  box-shadow:
+    0 0 16px
+      rgba(
+        139,
+        92,
+        246,
+        0.28
+      );
+}
+
+/* =====================================================
+   BOOKED
+===================================================== */
+
+.professional-slot-booked {
+  background:
+    linear-gradient(
+      160deg,
+      rgba(
+        80,
+        25,
+        35,
+        0.55
+      ),
+      rgba(
+        25,
+        14,
+        20,
+        0.95
+      )
+    );
+  border-color:
+    rgba(
+      239,
+      68,
+      68,
+      0.3
+    );
+  cursor:
+    not-allowed;
+  opacity:
+    0.72;
+}
+
+.professional-slot-booked
+.parking-car {
+  opacity:
+    0.45;
+}
+
+/* =====================================================
+   WALKWAY
+===================================================== */
+
+.pedestrian-walkway {
+  position:
+    absolute;
+  left:
+    18px;
+  right:
+    18px;
+  bottom:
+    16px;
+  height:
+    28px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  gap:
+    10px;
+  border-radius:
+    7px;
+  border:
+    1px dashed
+    rgba(
+      167,
+      139,
+      250,
+      0.25
+    );
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.05
+    );
+  color:
+    #777783;
+  font-size:
+    8px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.1px;
+}
+
+/* =====================================================
+   MAP BOTTOM
+===================================================== */
+
+.map-bottom-zone {
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    space-between;
+  padding:
+    14px 20px;
+  border-top:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.012
+    );
+}
+
+.security-zone {
+  padding:
+    7px 11px;
+  border-radius:
+    6px;
+  color:
+    #7e7e89;
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.025
+    );
+  font-size:
+    8px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.2px;
+}
+
+.stadium-direction {
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    8px;
+  color:
+    #c4b5fd;
+  font-size:
+    9px;
+  font-weight:
+    800;
+  letter-spacing:
+    1.3px;
+}
+
+.stadium-direction strong {
+  font-size:
+    16px;
+  color:
+    #8b5cf6;
+}
+
+/* =====================================================
+   MESSAGES
+===================================================== */
+
+.parking-message {
+  margin-top:
+    25px;
+  padding:
+    60px 20px;
+  text-align:
+    center;
+  border-radius:
+    16px;
+  border:
+    1px dashed
+    rgba(
+      255,
+      255,
+      255,
+      0.1
+    );
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.02
+    );
+}
+
+.parking-message h3 {
+  margin:
+    15px 0 7px;
+  font-size:
+    18px;
+}
+
+.parking-message p {
+  margin:
+    0;
+  color:
+    #92929d;
+  font-size:
+    13px;
+}
+
+.message-icon {
+  font-size:
+    36px;
+}
+
+.parking-message button {
+  margin-top:
+    20px;
+  border:
+    0;
+  padding:
+    10px 18px;
+  border-radius:
+    9px;
+  background:
+    #7c3aed;
+  color:
+    #ffffff;
+  cursor:
+    pointer;
+}
+
+.parking-spinner {
+  width:
+    34px;
+  height:
+    34px;
+  margin:
+    auto;
+  border-radius:
+    50%;
+  border:
+    3px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.12
+    );
+  border-top-color:
+    #8b5cf6;
+  animation:
+    parking-spin
+      0.8s
+      linear
+      infinite;
+}
+
+@keyframes parking-spin {
+  to {
+    transform:
+      rotate(360deg);
+  }
+}
+
+.error-message h3 {
+  color:
+    #fca5a5;
+}
+
+/* =====================================================
+   SUMMARY
+===================================================== */
+
+.parking-summary {
+  display:
+    grid;
+  grid-template-columns:
+    0.8fr
+    1.2fr;
+  gap:
+    40px;
+  align-items:
+    start;
+  padding:
+    30px;
+}
+
+.summary-content {
+  display:
+    flex;
+  flex-direction:
+    column;
+}
+
+.summary-row {
+  display:
+    flex;
+  justify-content:
+    space-between;
+  gap:
+    20px;
+  padding:
+    17px 0;
+  border-bottom:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.07
+    );
+}
+
+.summary-row div {
+  min-width:
+    0;
+}
+
+.summary-row span {
+  display:
+    block;
+  color:
+    #858590;
+  font-size:
+    11px;
+  margin-bottom:
+    6px;
+  text-transform:
+    uppercase;
+  letter-spacing:
+    0.7px;
+}
+
+.summary-row strong {
+  display:
+    block;
+  color:
+    #e5e5e9;
+  font-size:
+    14px;
+  line-height:
+    1.5;
+}
+
+.summary-row > strong {
+  color:
+    #c4b5fd;
+  white-space:
+    nowrap;
+}
+
+/* =====================================================
+   TOTAL
+===================================================== */
+
+.summary-total {
+  display:
+    flex;
+  justify-content:
+    space-between;
+  align-items:
+    center;
+  padding:
+    22px 0 18px;
+}
+
+.summary-total span {
+  color:
+    #bdbdc6;
+  font-size:
+    15px;
+  font-weight:
+    600;
+}
+
+.summary-total strong {
+  color:
+    #ffffff;
+  font-size:
+    27px;
+}
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.parking-action-buttons {
+  display:
+    flex;
+  flex-direction:
+    column;
+  gap:
+    12px;
+  margin-top:
+    18px;
+}
+
+.parking-continue-btn {
+  width:
+    100%;
+  border:
+    0;
+  border-radius:
+    12px;
+  padding:
+    15px 20px;
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #9333ea
+    );
+  color:
+    #ffffff;
+  font-size:
+    15px;
+  font-weight:
+    700;
+  cursor:
+    pointer;
+  transition:
+    transform
+      0.2s ease,
+    box-shadow
+      0.2s ease,
+    opacity
+      0.2s ease;
+}
+
+.parking-continue-btn:hover:not(:disabled) {
+  transform:
+    translateY(-2px);
+  box-shadow:
+    0 12px 30px
+      rgba(
+        124,
+        58,
+        237,
+        0.3
+      );
+}
+
+.parking-continue-btn:disabled {
+  opacity:
+    0.4;
+  cursor:
+    not-allowed;
+}
+
+.parking-skip-btn {
+  width:
+    100%;
+  padding:
+    14px 18px;
+  border:
+    1px solid
+    #7c3aed;
+  border-radius:
+    10px;
+  background:
+    #ffffff;
+  color:
+    #7c3aed;
+  font-size:
+    14px;
+  font-weight:
+    800;
+  cursor:
+    pointer;
+  transition:
+    0.2s ease;
+}
+
+.parking-skip-btn:hover:not(:disabled) {
+  background:
+    #f5f3ff;
+}
+
+.parking-skip-btn:disabled {
+  opacity:
+    0.55;
+  cursor:
+    not-allowed;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+  .parking-map-row {
+    grid-template-columns:
+      minmax(0, 1fr)
+      55px
+      minmax(0, 1fr);
+  }
+
+  .parking-side {
+    grid-template-columns:
+      1fr;
+  }
+
+  .professional-parking-slot {
+    min-height:
+      135px;
+  }
+}
+
+@media (max-width: 850px) {
+  .parking-summary {
+    grid-template-columns:
+      1fr;
+  }
+
+  .parking-section-header {
+    align-items:
+      flex-start;
+    flex-direction:
+      column;
+  }
+
+  .parking-live-info {
+    width:
+      100%;
+  }
+
+  .parking-map-legend {
+    justify-content:
+      flex-start;
+  }
+}
+
+@media (max-width: 700px) {
+  .vehicle-options {
+    grid-template-columns:
+      1fr;
+  }
+
+  .map-top-zone {
+    grid-template-columns:
+      1fr;
+    gap:
+      10px;
+  }
+
+  .parking-sign {
+    order:
+      -1;
+  }
+
+  .entry-gate,
+  .exit-gate {
+    width:
+      100%;
+  }
+
+  .parking-map-row {
+    grid-template-columns:
+      1fr;
+  }
+
+  .parking-central-lane {
+    min-height:
+      46px;
+    border-left:
+      0;
+    border-right:
+      0;
+    border-top:
+      1px dashed
+      rgba(
+        255,
+        255,
+        255,
+        0.09
+      );
+    border-bottom:
+      1px dashed
+      rgba(
+        255,
+        255,
+        255,
+        0.09
+      );
+  }
+
+  .lane-center-line {
+    top:
+      50%;
+    bottom:
+      auto;
+    left:
+      12px;
+    right:
+      12px;
+    border-left:
+      0;
+    border-top:
+      2px dashed
+      rgba(
+        255,
+        255,
+        255,
+        0.1
+      );
+  }
+
+  .parking-boundary {
+    padding:
+      45px 10px 55px;
+  }
+
+  .parking-location-card {
+    flex-direction:
+      column;
+  }
+
+  .parking-route {
+    flex-direction:
+      column;
+    align-items:
+      flex-start;
+  }
+
+  .route-line {
+    width:
+      1px;
+    height:
+      14px;
+    margin-left:
+      17px;
+  }
+}
+
+@media (max-width: 500px) {
+  .parking-header {
+    padding:
+      25px 5% 30px;
+  }
+
+  .parking-container {
+    width:
+      94%;
+  }
+
+  .parking-location-card,
+  .parking-slots-section,
+  .parking-summary {
+    padding:
+      22px;
+  }
+
+  .parking-floor {
+    padding:
+      12px;
+  }
+
+  .parking-boundary {
+    padding:
+      42px 8px 52px;
+  }
+
+  .professional-parking-slot {
+    min-height:
+      128px;
+    padding:
+      8px;
+  }
+
+  .parking-car {
+    width:
+      32px;
+    height:
+      60px;
+  }
+
+  .professional-slot-center {
+    height:
+      70px;
+  }
+
+  .parking-map-legend {
+    gap:
+      11px;
+    flex-wrap:
+      wrap;
+  }
+
+  .summary-row {
+    flex-direction:
+      column;
+    gap:
+      8px;
+  }
+
+  .summary-row > strong {
+    align-self:
+      flex-end;
+  }
+}
